@@ -1,86 +1,125 @@
 
 <div align="center">
 
-# 🌌 LAKSHYA
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:020604,50:062414,100:020604&height=240&section=header&text=LAKSHYA&fontSize=85&fontColor=52ff8b&fontAlignY=45&desc=ACCESS%20GRANTED%20%2F%2F%20WELCOME%20TO%20MY%20WORKSPACE&descSize=12&descColor=91b99d&animation=fadeIn" />
 
-### `Cloud Security | DevSecOps | Security Automation`
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=3000&pause=1000&color=52FF8B&center=true&vCenter=true&width=600&lines=Cloud+Security+%2F%2F+DevSecOps;Automating+security%2C+one+system+at+a+time;Understand.+Exploit.+Harden.+Recover.;Currently+compiling+my+next+move..." />
 
-*Securing the cloud. Automating the defense. Building what's next.*
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:06b6d4&height=180&section=header&text=Welcome%20to%20my%20GitHub&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
+`[ SYSTEM: ONLINE ]` &nbsp; ` [ USER: LAKSHYA ]` &nbsp; `[ MODE: BUILD ]`
 
-[![GitHub followers](https://img.shields.io/github/followers/Lakxya?style=for-the-badge&color=06b6d4&labelColor=0f172a)](https://github.com/Lakxya)
-[![GitHub stars](https://img.shields.io/github/stars/Lakxya?style=for-the-badge&color=8b5cf6&labelColor=0f172a)](https://github.com/Lakxya)
+<br/>
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+```bash
+┌──(lakshya㉿workstation)-[~]
+└─$ cat /etc/identity
+```
 
-Hey! I'm **Lakshya**, a Computer Science undergraduate specializing in
-**Cybersecurity & Forensics**.
+```text
+NAME       : Lakshya
+DOMAIN     : Cybersecurity & Cloud Infrastructure
+SPECIALTY  : DevSecOps / Cloud Security
+INTERESTS  : Security Automation / DFIR
+OS         : Linux / Windows
+STATUS     : Learning. Building. Breaking things.
+```
 
-I'm passionate about building secure cloud infrastructure, automating security
-operations, and understanding how systems can be attacked, defended, and recovered.
+I'm interested in the infrastructure most people never see.
 
-- ☁️ Exploring **AWS & Cloud Security**
-- 🔐 Learning and building with **DevSecOps**
-- ⚙️ Working with CI/CD, Docker & Kubernetes
-- 🛡️ Interested in Security Automation, Detection Engineering & DFIR
-- 🐍 Using Python to automate security workflows
-- 🎯 Goal: Become a Cloud Security / DevSecOps Engineer
+The permissions behind a cloud service.
+The pipeline that deploys an application.
+The logs that reveal something went wrong.
+The controls that stop it from happening again.
 
-> "Think like an attacker. Build like an engineer. Defend like a security professional."
-
----
-
-## ⚡ Tech Arsenal
-
-### ☁️ Cloud & Infrastructure
-<img src="https://skillicons.dev/icons?i=aws,terraform,docker,kubernetes,linux" />
-
-### ⚙️ DevOps & Automation
-<img src="https://skillicons.dev/icons?i=githubactions,git,github,jenkins,python,bash" />
-
-### 🔐 Security & Networking
-<img src="https://skillicons.dev/icons?i=kali,bash,linux,python" />
-
-### 💻 Development & Tools
-<img src="https://skillicons.dev/icons?i=vscode,powershell,fastapi,prometheus,grafana" />
+I like understanding systems from both sides — how they work, how they fail, and how to secure them.
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | Description | Focus |
-|---|---|---|
-| [CloudGuard](https://github.com/Lakxya) | AWS IAM security auditing and misconfiguration detection | AWS Security |
-| [NetworkWalks Internship](https://github.com/Lakxya/NetworkWalks-Internship-B084) | Practical networking, reconnaissance and security labs | Networking |
-| [Bug Bounty Studio](https://github.com/Lakxya/Bug-bounty) | Reconnaissance and vulnerability research toolkit | AppSec |
-
----
-
-## 📊 GitHub Statistics
+### `01 // OPERATING ENVIRONMENT`
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Lakxya&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=06b6d4&icon_color=8b5cf6&text_color=c9d1d9" />
+<img src="https://skillicons.dev/icons?i=linux,kali,windows,aws,docker,kubernetes,terraform,python,bash,powershell,git,github,githubactions,jenkins,vscode&theme=dark" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lakxya&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=06b6d4&text_color=c9d1d9" />
+</div>
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Lakxya&theme=tokyonight&hide_border=true&background=0D1117&ring=06b6d4&fire=8b5cf6&currStreakLabel=06b6d4" />
+```text
+[ CLOUD       ]  AWS
+[ CONTAINERS  ]  Docker / Kubernetes
+[ IaC         ]  Terraform
+[ AUTOMATION  ]  Python / Bash / PowerShell
+[ CI/CD       ]  GitHub Actions / Jenkins
+[ SECURITY    ]  Networking / Recon / DFIR
+[ MONITORING  ]  Prometheus / Grafana
+```
+
+---
+
+### `02 // CURRENT OPERATIONS`
+
+```yaml
+primary_objective: cloud_security
+secondary_objective: devsecops
+
+in_progress:
+  - kubernetes
+  - argocd
+  - terraform
+  - python_security_automation
+
+areas_of_interest:
+  - cloud_infrastructure_security
+  - iam_and_access_control
+  - security_in_ci_cd
+  - detection_engineering
+  - digital_forensics
+
+approach: understand_before_automating
+```
+
+---
+
+### `03 // SYSTEM METRICS`
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Lakxya&show_icons=true&hide_border=true&bg_color=050b07&title_color=52ff8b&icon_color=52ff8b&text_color=b6cbb9&ring_color=52ff8b" width="49%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lakxya&layout=compact&hide_border=true&bg_color=050b07&title_color=52ff8b&text_color=b6cbb9" width="49%" />
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Lakxya&theme=dark&hide_border=true&background=050b07&ring=52ff8b&fire=52ff8b&currStreakLabel=52ff8b&sideLabels=52ff8b" width="80%" />
 
 </div>
 
 ---
 
-## 🌐 Connect With Me
+### `04 // ACTIVITY TRACE`
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/lakshyaatulkar/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Lakxya)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Lakxya&bg_color=050b07&color=52ff8b&line=168c48&point=adffc5&area=true&hide_border=true&custom_title=ACTIVITY%20LOG" width="100%" />
+
+</div>
+
+---
+
+### `05 // ESTABLISH CONNECTION`
+
+```bash
+root@lakshya:~$ ssh connect@social
+```
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GITHUB-52ff8b?style=for-the-badge&logo=github&logoColor=000000)](https://github.com/Lakxya)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-52ff8b?style=for-the-badge&logo=linkedin&logoColor=000000)](https://linkedin.com/in/lakshyaatulkar/)
 
 </div>
 
@@ -88,11 +127,14 @@ operations, and understanding how systems can be attacked, defended, and recover
 
 <div align="center">
 
-### 🌌 Somewhere between code and security.
+```text
+CONNECTION ESTABLISHED.
+SESSION ACTIVE.
+MORE TO COME.
+```
 
-*Building. Breaking. Securing. Repeating.*
+<sub>BUILT IN THE TERMINAL. REFINED THROUGH EXPERIENCE.</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:312e81,100:0f172a&height=100&section=footer" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020604,50:062414,100:020604&height=70&section=footer" />
 
 </div>
-
