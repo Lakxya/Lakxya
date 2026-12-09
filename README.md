@@ -1,110 +1,143 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080d0b,50:10251c,100:080d0b&height=190&section=header&text=Lakshya&fontSize=65&fontColor=d8f3e2&fontAlignY=43&desc=CYBERSECURITY%20%2F%20CLOUD%20%2F%20AUTOMATION&descSize=12&descColor=76c99a&animation=fadeIn" />
+<a href="https://github.com/Lakxya">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=64&duration=2200&pause=1000&color=83F0B1&center=true&vCenter=true&repeat=true&width=850&height=110&lines=LAKSHYA" alt="Lakshya" />
+</a>
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Lakxya-101812?style=flat-square&logo=github&logoColor=9be5b4)](https://github.com/Lakxya)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-101812?style=flat-square&logo=linkedin&logoColor=9be5b4)](https://linkedin.com/in/lakshyaatulkar/)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=15&duration=3500&pause=1300&color=91AFA0&center=true&vCenter=true&width=700&height=35&repeat=true&lines=cloud+security+%2F%2F+devsecops;infrastructure+with+security+in+mind;automate.+secure.+understand." />
+
+<br/><br/>
+
+`B.TECH (HONS.) CSE` &nbsp;·&nbsp; `CYBERSECURITY & FORENSICS` &nbsp;·&nbsp; `2026`
 
 <br/>
+
+[GitHub](https://github.com/Lakxya) &nbsp; / &nbsp; [LinkedIn](https://linkedin.com/in/lakshyaatulkar/)
 
 </div>
 
-I'm Lakshya, a 6th-semester B.Tech (Hons.) Computer Science student specializing in **Cybersecurity & Forensics**.
+---
 
-My interests are around cloud infrastructure, security engineering and automation — particularly the work that goes into making software delivery and cloud environments more secure.
+### 01 — A little about me
 
-I enjoy understanding how things work under the hood, experimenting with infrastructure, and turning what I learn into something practical.
+I'm Lakshya, a 6th-semester Computer Science undergraduate specializing in Cybersecurity & Forensics.
 
-<br/>
+My focus is on **DevSecOps and Cloud Security** — understanding infrastructure, securing cloud environments and bringing security into the software delivery process.
 
-### / what I'm into
+I prefer learning by building, breaking things in controlled environments, and figuring out why something works the way it does.
 
-- Cloud Security — AWS, IAM, infrastructure security.
-- DevSecOps — integrating security into CI/CD pipelines.
-- Infrastructure as Code — Terraform.
-- Container Security — Docker, Kubernetes.
-- Security Automation — Python, Bash and automation workflows.
+---
 
-<br/>
+### 02 — The environment
 
-### / tools I work with
+<div align="center">
 
-<div align="left">
-
-<img src="https://skillicons.dev/icons?i=aws,linux,docker,kubernetes,terraform,python,git,github,githubactions,jenkins,bash,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=aws,linux,docker,kubernetes,terraform,python,bash,git,github,githubactions,jenkins,powershell,vscode&theme=dark" />
 
 </div>
 
-<br/>
+---
 
-### / things I've been learning
+### 03 — Ground covered
 
 **CI/CD & DevSecOps**
 
-GitHub Actions, workflow orchestration, jobs and dependencies, self-hosted runners, reusable workflows, matrix builds, Docker image publishing and automated deployments.
-
-Security integration: Gitleaks, Trivy, SonarQube, npm audit, Hadolint and OWASP ZAP.
+- GitHub Actions — workflows, YAML, triggers, jobs, steps and dependencies.
+- Reusable workflows, workflow calls, scheduled pipelines and matrix builds.
+- Self-hosted runners and EC2-based deployment.
+- Docker image build, tagging and publishing to Docker Hub / GHCR.
+- CI/CD integration with Docker Compose.
+- Shift-left security and security gates.
+- SAST — SonarQube.
+- DAST — OWASP ZAP.
+- Secret scanning — Gitleaks.
+- Dependency scanning — npm audit, govulncheck.
+- Container security — Trivy, Hadolint.
+- Multi-stage Dockerfiles and hardened/distroless images.
 
 **Linux**
 
-Users and groups, permissions, package management, processes, services, environment variables, Bash, cron jobs, filesystem structure and Nginx.
+- Linux fundamentals and installation using VirtualBox and WSL.
+- Users, groups and file permissions.
+- Package management.
+- Processes and services.
+- Environment variables, PATH and `.bashrc`.
+- Filesystem hierarchy.
+- Bash commands and shell operations.
+- Archives and compression.
+- Cron jobs and scheduled tasks.
+- Nginx fundamentals and file transfers.
 
-<br/>
+---
 
-### / selected work
+### 04 — Things I've built
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**01. SentinelScan**
+<h3>01 / SentinelScan</h3>
 
-Cloud security / Security automation
+<img src="https://img.shields.io/badge/DEVSECOPS-LOCAL--FIRST-173c2b?style=flat-square&labelColor=080d0b"/>
 
-An exploration of security scanning and identifying potential security issues through automation.
+A local-first security assessment CLI covering multiple security domains.
+
+Secret detection, SAST, IaC, dependency analysis, Docker, Kubernetes, AWS posture, DAST, network assessment, architecture analysis and remediation guidance.
+
+<br/>
+
+<a href="https://github.com/Lakxya/SentinelScan">EXPLORE REPOSITORY ↗</a>
 
 </td>
 <td width="50%" valign="top">
 
-**02. BugBounty**
+<h3>02 / BugBounty</h3>
 
-<sub>IN PROGRESS</sub>
+<img src="https://img.shields.io/badge/STATUS-IN%20PROGRESS-40351d?style=flat-square&labelColor=080d0b"/>
 
-Reconnaissance and vulnerability research toolkit. Building and improving the workflow with an emphasis on scope enforcement and reliable scan data.
+A self-hosted reconnaissance and vulnerability discovery platform.
 
-[View repository ↗](https://github.com/Lakxya/Bug-bounty)
+Built around a Next.js frontend, FastAPI backend, PostgreSQL, Celery, Redis and Docker-isolated scanning tools.
+
+Currently under development.
+
+<br/>
+
+<a href="https://github.com/Lakxya/Bug-bounty">EXPLORE REPOSITORY ↗</a>
 
 </td>
 </tr>
 </table>
 
-<br/>
+---
 
-### / github activity
+### 05 — Activity
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Lakxya&bg_color=080d0b&color=9be5b4&line=3e9b70&point=c5f7d5&area=true&hide_border=true" />
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Lakxya&bg_color=080d0b&color=9be5b4&line=48b982&point=d8f3e2&area=true&hide_border=true&custom_title=CONTRIBUTION%20HISTORY" />
 
-<br/>
+<br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=Lakxya&show_icons=true&hide_border=true&bg_color=080d0b&title_color=9be5b4&text_color=c2d5c8&icon_color=65c994" />
+<img src="https://github-readme-stats.vercel.app/api?username=Lakxya&show_icons=true&hide_border=true&bg_color=080d0b&title_color=83f0b1&text_color=c1d4c8&icon_color=83f0b1&rank_icon=github" />
 
 </div>
-
-<br/>
 
 ---
 
 <div align="center">
 
-<sub>Still learning. Still experimenting. Always building.</sub>
+<br/>
+
+<sub>Curiosity got me here. Building keeps me going.</sub>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080d0b,50:10251c,100:080d0b&height=65&section=footer" />
+`END OF FILE — MORE TO COME.`
+
+<br/>
 
 </div>
