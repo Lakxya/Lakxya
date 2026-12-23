@@ -1,143 +1,252 @@
+&#x20;\<div align="center">
 
-<div align="center">
+# `Lakshya`
 
-<a href="https://github.com/Lakxya">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=64&duration=2200&pause=1000&color=83F0B1&center=true&vCenter=true&repeat=true&width=850&height=110&lines=LAKSHYA" alt="Lakshya" />
-</a>
+### Cloud Security Engineer | DevSecOps | AWS
 
-<br/>
+Building secure cloud infrastructure, automating deployments, and engineering security into the software lifecycle.
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=15&duration=3500&pause=1300&color=91AFA0&center=true&vCenter=true&width=700&height=35&repeat=true&lines=cloud+security+%2F%2F+devsecops;infrastructure+with+security+in+mind;automate.+secure.+understand." />
 
-<br/><br/>
 
-`B.TECH (HONS.) CSE` &nbsp;·&nbsp; `CYBERSECURITY & FORENSICS` &nbsp;·&nbsp; `2026`
+\
 
-<br/>
 
-[GitHub](https://github.com/Lakxya) &nbsp; / &nbsp; [LinkedIn](https://linkedin.com/in/lakshyaatulkar/)
-
-</div>
+\</div>
 
 ---
 
-### 01 — A little about me
+## `whoami`
 
-I'm Lakshya, a 6th-semester Computer Science undergraduate specializing in Cybersecurity & Forensics.
+```bash
+$ whoami
+Lakshya
 
-My focus is on **DevSecOps and Cloud Security** — understanding infrastructure, securing cloud environments and bringing security into the software delivery process.
+$ cat /etc/role
+Cloud Security & DevSecOps Engineer (Aspiring)
 
-I prefer learning by building, breaking things in controlled environments, and figuring out why something works the way it does.
+$ cat /etc/mission
+Build secure infrastructure.
+Automate everything possible.
+Make security part of every deployment.
+```
 
----
+I'm a Computer Science undergraduate focused on **Cloud Security, DevOps, and DevSecOps engineering**.
 
-### 02 — The environment
+I enjoy working at the intersection of infrastructure, automation, and security.
 
-<div align="center">
+My approach is simple:
 
-<img src="https://skillicons.dev/icons?i=aws,linux,docker,kubernetes,terraform,python,bash,git,github,githubactions,jenkins,powershell,vscode&theme=dark" />
+- Build real systems instead of collecting tutorials.
+- Understand infrastructure instead of blindly deploying it.
+- Automate repetitive operations.
+- Integrate security throughout the development lifecycle.
+- Document everything worth learning.
 
-</div>
-
----
-
-### 03 — Ground covered
-
-**CI/CD & DevSecOps**
-
-- GitHub Actions — workflows, YAML, triggers, jobs, steps and dependencies.
-- Reusable workflows, workflow calls, scheduled pipelines and matrix builds.
-- Self-hosted runners and EC2-based deployment.
-- Docker image build, tagging and publishing to Docker Hub / GHCR.
-- CI/CD integration with Docker Compose.
-- Shift-left security and security gates.
-- SAST — SonarQube.
-- DAST — OWASP ZAP.
-- Secret scanning — Gitleaks.
-- Dependency scanning — npm audit, govulncheck.
-- Container security — Trivy, Hadolint.
-- Multi-stage Dockerfiles and hardened/distroless images.
-
-**Linux**
-
-- Linux fundamentals and installation using VirtualBox and WSL.
-- Users, groups and file permissions.
-- Package management.
-- Processes and services.
-- Environment variables, PATH and `.bashrc`.
-- Filesystem hierarchy.
-- Bash commands and shell operations.
-- Archives and compression.
-- Cron jobs and scheduled tasks.
-- Nginx fundamentals and file transfers.
+> Security shouldn't be a checkpoint before deployment. It should be engineered into the entire lifecycle.
 
 ---
 
-### 04 — Things I've built
+## `⚡ Core Focus`
 
-<table>
-<tr>
-<td width="50%" valign="top">
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-<h3>01 / SentinelScan</h3>
+### ☁️ Cloud Engineering
 
-<img src="https://img.shields.io/badge/DEVSECOPS-LOCAL--FIRST-173c2b?style=flat-square&labelColor=080d0b"/>
+- AWS architecture
+- IAM & least privilege
+- VPC & networking
+- Serverless infrastructure
+- Cloud infrastructure security
+- Infrastructure as Code
 
-A local-first security assessment CLI covering multiple security domains.
+\</td>
+\<td width="50%" valign="top">
 
-Secret detection, SAST, IaC, dependency analysis, Docker, Kubernetes, AWS posture, DAST, network assessment, architecture analysis and remediation guidance.
+### ⚙️ DevOps Engineering
 
-<br/>
+- Linux & shell scripting
+- Git & GitHub
+- CI/CD pipelines
+- Docker & containers
+- Kubernetes
+- Infrastructure automation
 
-<a href="https://github.com/Lakxya/SentinelScan">EXPLORE REPOSITORY ↗</a>
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
 
-</td>
-<td width="50%" valign="top">
+### 🔐 DevSecOps
 
-<h3>02 / BugBounty</h3>
+- Secure CI/CD
+- SAST & SCA
+- Container security
+- IaC security
+- Dependency scanning
+- Automated security gates
 
-<img src="https://img.shields.io/badge/STATUS-IN%20PROGRESS-40351d?style=flat-square&labelColor=080d0b"/>
+\</td> \<td width="50%" valign="top">
 
-A self-hosted reconnaissance and vulnerability discovery platform.
+### 🐍 Automation & Development
 
-Built around a Next.js frontend, FastAPI backend, PostgreSQL, Celery, Redis and Docker-isolated scanning tools.
+- Python
+- Bash
+- FastAPI
+- Boto3
+- REST APIs
+- Backend development
 
-Currently under development.
-
-<br/>
-
-<a href="https://github.com/Lakxya/Bug-bounty">EXPLORE REPOSITORY ↗</a>
-
-</td>
-</tr>
-</table>
-
----
-
-### 05 — Activity
-
-<div align="center">
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Lakxya&bg_color=080d0b&color=9be5b4&line=48b982&point=d8f3e2&area=true&hide_border=true&custom_title=CONTRIBUTION%20HISTORY" />
-
-<br/><br/>
-
-<img src="https://github-readme-stats.vercel.app/api?username=Lakxya&show_icons=true&hide_border=true&bg_color=080d0b&title_color=83f0b1&text_color=c1d4c8&icon_color=83f0b1&rank_icon=github" />
-
-</div>
+\</td> \</tr> \</table>
 
 ---
 
-<div align="center">
+## `🚀 Featured Engineering Projects`
 
-<br/>
+### 01. WarmSignal
 
-<sub>Curiosity got me here. Building keeps me going.</sub>
+**Serverless AWS application with secure authentication and cloud infrastructure.**
 
-<br/><br/>
+- AWS Lambda and API Gateway
+- Amazon Cognito authentication
+- DynamoDB data layer
+- EventBridge and SNS integration
+- S3 and CloudFront delivery
+- GitHub Actions with AWS OIDC
 
-`END OF FILE — MORE TO COME.`
+**Focus:** AWS Architecture · Cloud Security · Serverless · CI/CD
 
-<br/>
+[→ Explore WarmSignal](https://github.com/Lakxya/WarmSignal)
 
-</div>
+### 02. SentinelScan
+
+**Security tooling and automation project.**
+
+Explore the repository for implementation details and development progress.
+
+[→ Explore repositories](https://github.com/Lakxya?tab=repositories)
+
+### 03. Bug Bounty Recon & Vulnerability Studio
+
+**A security automation project focused on structured reconnaissance and vulnerability assessment.**
+
+- Scope validation
+- Safe target handling
+- Reconnaissance workflows
+- Automation and backend engineering
+
+**Focus:** Python · Security Automation · Application Security
+
+[→ Explore repositories](https://github.com/Lakxya?tab=repositories)
+
+---
+
+## `🛠️ Technology Stack`
+
+### Cloud & Infrastructure
+
+
+
+\
+
+
+### CI/CD & Automation
+
+
+
+\
+
+
+### AWS Services
+
+`IAM` `Lambda` `API Gateway` `Cognito` `DynamoDB` `S3` `CloudFront` `EventBridge` `SNS` `CloudWatch`
+
+### Development
+
+`Python` `FastAPI` `JavaScript` `Node.js` `REST APIs` `YAML` `JSON`
+
+---
+
+## `📡 Engineering Philosophy`
+
+```text
+          ┌──────────────────┐
+          │      DESIGN      │
+          └────────┬─────────┘
+                   ↓
+          ┌──────────────────┐
+          │       BUILD      │
+          └────────┬─────────┘
+                   ↓
+          ┌──────────────────┐
+          │   SECURITY SCAN  │
+          └────────┬─────────┘
+                   ↓
+          ┌──────────────────┐
+          │       TEST       │
+          └────────┬─────────┘
+                   ↓
+          ┌──────────────────┐
+          │      DEPLOY      │
+          └────────┬─────────┘
+                   ↓
+          ┌──────────────────┐
+          │     MONITOR      │
+          └──────────────────┘
+```
+
+Every engineering project should answer:
+
+- Is it secure?
+- Can it scale?
+- Can it be automated?
+- Can it be monitored?
+- Can someone else reproduce it?
+
+---
+
+## `📊 GitHub Statistics`
+
+\<div align="center">
+
+
+
+
+
+
+
+\</div>
+
+---
+
+## `🎯 Current Direction`
+
+```yaml
+primary_focus:
+  - Cloud Security
+  - DevSecOps Engineering
+  - AWS Infrastructure
+  - Secure CI/CD
+
+engineering_priorities:
+  - Python automation
+  - Docker & Kubernetes
+  - Terraform & IaC
+  - Cloud security automation
+  - Monitoring & observability
+
+goal:
+  - Build production-oriented projects
+  - Develop strong engineering fundamentals
+  - Contribute to real-world infrastructure
+```
+
+---
+
+\<div align="center">
+
+### `> Build securely. Automate relentlessly. Engineer responsibly.`
+
+**Learning through implementation • Building through experimentation**
+
+
+
+\</div>
